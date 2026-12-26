@@ -17,6 +17,13 @@ local function near(src, at, dist)
 end
 local function atDoor(src) return GetPlayerRoutingBucket(src) == 0 and near(src, Config.Door.xyz, Config.CounterDistance + 3.0) end
 
+-- Cuffed or in jail (rsg-police).
+local function held(src)
+    if GetResourceState('rsg-police') ~= 'started' then return false end
+    local ok, yes = pcall(function() return exports['rsg-police']:IsCuffed(src) or exports['rsg-police']:IsJailed(src) end)
+    return ok and yes == true
+end
+
 local function working(src)
     local job = core:GetJob(src)
     return type(job) == 'table' and job.name == Config.Job
@@ -117,6 +124,7 @@ Callback.register('start', function(src)
     if not core:GetPlayerData(src) or core:IsDead(src) then return fail('err_generic') end
     if not working(src) then return fail(core:HasJob(src, Config.Job) and 'err_switch' or 'err_job') end
     if not atDoor(src) or GetVehiclePedIsIn(GetPlayerPed(src), false) ~= 0 then return fail('err_counter') end
+    if held(src) then return fail('err_cuffed') end -- the way in would take them away from the police
     local now = os.time()
     if startedAt[src] and now - startedAt[src] < Config.StartCooldown then return fail('err_shift_cooldown') end
     startedAt[src] = now

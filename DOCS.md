@@ -80,5 +80,8 @@ Languages: en, de, el, es, fr, ja, nl, pl, pt-br, ro.
 Uses the shared webhook system of rsg-core, channel `forklift`. Set `set rsg_webhook_forklift "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Nothing is sent until a webhook is set.
 Events: `hire`, `shift`, `set` (`Config.LogHire`, `LogShift`, `LogRuns`). Use `/webhooktest forklift` to check it.
 
+## 1.0.1: fixes
+A player who is cuffed or in jail (rsg-police) can no longer start a shift. The way in put them in their own copy of the warehouse, away from the officers.
+
 ## Support
 https://buymeacoffee.com/rexshack · https://rexshack.tebex.store

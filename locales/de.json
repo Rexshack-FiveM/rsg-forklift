@@ -1,5 +1,6 @@
 {
   "err_generic": "Etwas ist schiefgelaufen.",
+  "err_cuffed": "Nicht, solange du in Gewahrsam bist.",
   "target_start": "Schicht beginnen",
   "target_stop": "Schicht beenden",
   "prompt_start": "Drücke ~INPUT_CONTEXT~, um deine Schicht zu beginnen",

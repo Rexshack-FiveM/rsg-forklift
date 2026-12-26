@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-forklift'
 author 'RexShack'
-version '1.0.0'
+version '1.0.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-forklift'
 description 'RSG forklift job for FiveM for GTA V Enhanced: sort crates in the Alpha Mail warehouse and load five vans over the conveyor belt'
 shared_scripts { '@rsg-core/shared/locale.lua', '@rsg-core/shared/callback.lua', 'shared/config.lua' }

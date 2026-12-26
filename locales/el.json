@@ -1,5 +1,6 @@
 {
   "err_generic": "Κάτι πήγε στραβά.",
+  "err_cuffed": "Όχι όσο είσαι υπό κράτηση.",
   "target_start": "Έναρξη βάρδιας",
   "target_stop": "Λήξη βάρδιας",
   "prompt_start": "Πάτησε ~INPUT_CONTEXT~ για να ξεκινήσεις τη βάρδια",

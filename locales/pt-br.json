@@ -1,5 +1,6 @@
 {
   "err_generic": "Algo deu errado.",
+  "err_cuffed": "Não enquanto estiver detido.",
   "target_start": "Começar turno",
   "target_stop": "Encerrar turno",
   "prompt_start": "Pressione ~INPUT_CONTEXT~ para começar o turno",

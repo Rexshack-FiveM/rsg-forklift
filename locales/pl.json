@@ -1,5 +1,6 @@
 {
   "err_generic": "Coś poszło nie tak.",
+  "err_cuffed": "Nie podczas zatrzymania.",
   "target_start": "Zacznij zmianę",
   "target_stop": "Zakończ zmianę",
   "prompt_start": "Naciśnij ~INPUT_CONTEXT~, aby zacząć zmianę",

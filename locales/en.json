@@ -1,5 +1,6 @@
 {
   "err_generic": "Something went wrong.",
+  "err_cuffed": "Not while you are in custody.",
   "target_start": "Start shift",
   "target_stop": "End shift",
   "prompt_start": "Press ~INPUT_CONTEXT~ to start your shift",

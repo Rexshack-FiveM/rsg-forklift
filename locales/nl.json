@@ -1,5 +1,6 @@
 {
   "err_generic": "Er ging iets mis.",
+  "err_cuffed": "Niet terwijl je vastzit.",
   "target_start": "Dienst starten",
   "target_stop": "Dienst beëindigen",
   "prompt_start": "Druk op ~INPUT_CONTEXT~ om je dienst te starten",

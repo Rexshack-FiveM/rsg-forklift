@@ -1,5 +1,6 @@
 {
   "err_generic": "Ceva nu a mers bine.",
+  "err_cuffed": "Nu cât timp ești reținut.",
   "target_start": "Începe tura",
   "target_stop": "Încheie tura",
   "prompt_start": "Apasă ~INPUT_CONTEXT~ pentru a începe tura",

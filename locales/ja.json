@@ -1,5 +1,6 @@
 {
   "err_generic": "問題が発生しました。",
+  "err_cuffed": "拘束中はできません。",
   "target_start": "シフト開始",
   "target_stop": "シフト終了",
   "prompt_start": "~INPUT_CONTEXT~ を押してシフトを開始",

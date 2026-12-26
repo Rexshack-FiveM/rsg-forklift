@@ -1,5 +1,6 @@
 {
   "err_generic": "Une erreur est survenue.",
+  "err_cuffed": "Pas pendant votre détention.",
   "target_start": "Commencer le service",
   "target_stop": "Finir le service",
   "prompt_start": "Appuyez sur ~INPUT_CONTEXT~ pour commencer votre service",
